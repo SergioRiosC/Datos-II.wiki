@@ -4,7 +4,20 @@
 **Fecha:13/02/20**    
 * Tema: Administración de memoria
 * Actividad: Exposiciones rápidas de temas de la lectura del capítulo 3 de Sistemas Operativos Modernos de Tanenbaum
-* Explicación de teoría del capítulo 3 de Sistemas Operativos Modernos de Tanenbaum
+* Explicación de teoría del capítulo 3 de Sistemas Operativos Modernos de Tanenbaum   
+**Fecha: 18/02/20**   
+* Tema: Stack y Heap   
+* 
+*
+*
+**Fecha: 20/02/20**   
+* Tema: Punteros, Referencias y Paso de Parametros   
+* Explicacion de operadores & y * para manejo de punteros    
+* Sharing, Shallow copy y deep copy   
+* Concepto de Referencia  
+* Paso por valor   
+* Paso por Referencia   
+
 
 
 
