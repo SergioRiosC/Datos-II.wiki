@@ -10,7 +10,8 @@
 * Tema: Stack y Heap   
 * 
 *
-*
+*   
+
 **Fecha: 20/02/20**   
 * Tema: Punteros, Referencias y Paso de Parametros   
 * Explicacion de operadores & y * para manejo de punteros    
@@ -20,8 +21,15 @@
 * Paso por Referencia      
 **Fecha 25/02/20**   
 * Quiz 1   
-* 
+* Garbage Collector      
 
+**Fecha: 27/02/20**   
+*  UML   
+* Patrones de diseño   
+* Calidad de Software   
+* Repaso de POO    
+* Modelo de Casos de Uso   
+* 
 
 
 
