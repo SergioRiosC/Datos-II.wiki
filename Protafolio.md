@@ -19,6 +19,7 @@
 * Concepto de Referencia  
 * Paso por valor   
 * Paso por Referencia      
+
 **Fecha 25/02/20**   
 * Quiz 1   
 * Garbage Collector      
@@ -29,10 +30,17 @@
 * Calidad de Software   
 * Repaso de POO    
 * Modelo de Casos de Uso   
-* 
-
-
-
-
-
-
+* Modelo funcional
+   
+**Fecha: 03/03/20**   
+* Tema: Patrones de diseño   
+* Modelo de caso de uso   
+* Modelo de objetos   
+* Modelo dinamico   
+* Patrones de diseño   
+* Builder   
+* Patrones estructurales   
+* Facade   
+* Adapter   
+* Observer   
+* Cadena de responsabilidad   
