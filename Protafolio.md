@@ -7,10 +7,12 @@
 * Explicación de teoría del capítulo 3 de Sistemas Operativos Modernos de Tanenbaum     
  
 **Fecha: 18/02/20**   
-* Tema: Stack y Heap   
-* 
-*
-*   
+* Tema: Stack y Heap      
+* Malloc   
+* Calloc    
+* Realloc   
+* Free   
+* Manejo de Heap, manejo de Stack
 
 **Fecha: 20/02/20**   
 * Tema: Punteros, Referencias y Paso de Parametros   
