@@ -46,3 +46,24 @@
 * Adapter   
 * Observer   
 * Cadena de responsabilidad   
+
+**Fecha:05/03/20**    
+* Calidad de Software      
+* QA, QC, Testing   
+* Requerimientos Funcionales   
+* Requerimiento no Funcional   
+* ISO/IEC 9126-1   
+* Modelo de calidad   
+* Metricas internas
+* Metricas externas   
+* Calidad de metricas   
+* 
+
+
+
+
+
+
+
+
+ 
