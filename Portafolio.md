@@ -57,6 +57,14 @@
 * Metricas internas
 * Metricas externas   
 * Calidad de metricas   
+
+**Fecha: 10/03/20**   
+* Testing    
+* Test Driven Design   
+* Black box   
+* White box   
+* Unit Testing    
+* Factores que hacen que un software apeste   
 * 
 
 
