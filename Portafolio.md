@@ -65,7 +65,16 @@
 * White box   
 * Unit Testing    
 * Factores que hacen que un software apeste   
-* 
+   
+**Fecha 12/03/20**   
+* Analisis de algoritmos   
+* Definicion de algoritmos   
+* Formas de representar un algoritmo   
+* Factores que afectan un algoritmo   
+* Modelos de evaluacion   
+* Complejidad computacional   
+* Niveles de complejidad   
+
 
 
 
