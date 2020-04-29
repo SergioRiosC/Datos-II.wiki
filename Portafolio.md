@@ -73,7 +73,22 @@
 * Factores que afectan un algoritmo   
 * Modelos de evaluacion   
 * Complejidad computacional   
-* Niveles de complejidad   
+* Niveles de complejidad       
+
+**Fecha: del 17/03/20 hasta 28/4/20**   
+* **Paro debido al covid-19**   
+
+**Fecha: 28/04/20**   
+* Clase de repaso   
+* Gestión de memoria   
+* Formas de gestion de memoria   
+* Actividad: Reconocimiento de partes de memoria virtual   
+* Stack y Heap   
+* Punteros   
+* Paso de Parametros   
+* Garbage collector de Java    
+
+
 
 
 
