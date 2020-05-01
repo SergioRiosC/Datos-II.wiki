@@ -86,7 +86,18 @@
 * Stack y Heap   
 * Punteros   
 * Paso de Parametros   
-* Garbage collector de Java    
+* Garbage collector de Java       
+   
+**Fecha: 30/4/20**   
+* UML, patrones de diseño y calidad de Software   
+* Kahoot de repaso   
+* POO   
+* Actividad en  Classroom   
+* Funcional, Objetos, Dinamico   
+* Diagramas de caso de uso, de clases, de componentes, de despliegue, de secuencia   
+* 
+
+
 
 
 
