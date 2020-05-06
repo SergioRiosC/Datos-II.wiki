@@ -94,8 +94,22 @@
 * POO   
 * Actividad en  Classroom   
 * Funcional, Objetos, Dinamico   
-* Diagramas de caso de uso, de clases, de componentes, de despliegue, de secuencia   
-* 
+* Diagramas de caso de uso, de clases, de componentes, de despliegue, de secuencia      
+   
+**Fecha: 05/5/20**   
+* Kahoot de repaso   
+* Patrones de diseño 
+* Creacionales, Estructurales, De Comportamiento   
+* Patrones Builder,Facade, Adapter, Observer,  Cadena de Responsabilidad      
+* Actividad de Classroom    
+* Calidad de Software    
+* QA, QC, Testing   
+* Whitebox, Blackbox    
+* Actividad en Classroom   
+   
+**Fecha: 07/5/20**   
+*
+
 
 
 
