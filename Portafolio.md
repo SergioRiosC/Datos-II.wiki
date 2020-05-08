@@ -108,7 +108,11 @@
 * Actividad en Classroom   
    
 **Fecha: 07/5/20**   
-*
+* Kahoot de Repaso   
+* Análisis de Algoritmos   
+* Modelos de Evaluación de algoritmos
+* Complejidad computacional   
+
 
 
 
