@@ -111,7 +111,14 @@
 * Kahoot de Repaso   
 * Análisis de Algoritmos   
 * Modelos de Evaluación de algoritmos
-* Complejidad computacional   
+* Complejidad computacional      
+   
+**Fecha: 12/05/20**   
+* Actividad en Menti
+* Analisis de Algoritmos   
+* Actividad con Zoom   
+* Complejidad de algoritmos  
+* Conteo de instrucciones
 
 
 
