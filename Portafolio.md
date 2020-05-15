@@ -118,7 +118,17 @@
 * Analisis de Algoritmos   
 * Actividad con Zoom   
 * Complejidad de algoritmos  
-* Conteo de instrucciones
+* Conteo de instrucciones   
+   
+**Fecha: 14/05/20**  
+* Kahoot de repaso   
+* Algoritmos de busqueda  
+* Binary search   
+* Interpolation search   
+* Hashing      
+* Pathfinding   
+
+
 
 
 
