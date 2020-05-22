@@ -126,20 +126,12 @@
 * Binary search   
 * Interpolation search   
 * Hashing      
+* Pathfinding       
+     
+**Fecha: 21/05/20**   
+* Quiz 4   
 * Pathfinding   
-
-
-
-
-
-
-
-
-
-
-
-
-
+* A*    
 
 
 
