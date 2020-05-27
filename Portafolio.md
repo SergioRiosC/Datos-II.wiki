@@ -131,7 +131,17 @@
 **Fecha: 21/05/20**   
 * Quiz 4   
 * Pathfinding   
-* A*    
+* A*       
+   
+**Fecha: 26/05/20**   
+* Desoño de algoritmos    
+* Divide and conquer   
+
+
+
+
+
+
 
 
 
