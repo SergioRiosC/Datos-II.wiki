@@ -135,7 +135,14 @@
    
 **Fecha: 26/05/20**   
 * Desoño de algoritmos    
-* Divide and conquer   
+* Divide and conquer      
+   
+**Fecha:28/05/20**   
+* Backtracking   
+* 8 reinas   
+   
+**Fecha: 2/05/20**   
+
 
 
 
