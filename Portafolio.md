@@ -141,7 +141,16 @@
 * Backtracking   
 * 8 reinas   
    
-**Fecha: 2/05/20**   
+**Fecha: 02/06/20**  
+* Kahhot de repaso   
+* Dynamic programing   
+* Fibonacci   
+* Knapsack problem   
+* Cashier problem   
+* Actividad en grupos zoom   
+   
+**Fecha: 04/06/20**   
+* 
 
 
 
