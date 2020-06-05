@@ -150,7 +150,10 @@
 * Actividad en grupos zoom   
    
 **Fecha: 04/06/20**   
-* 
+* Actividad en zoom de repaso de algoritmos   
+* Algoritmos heuristicos
+* Algoritmos geneticos   
+* Algorimos voraces
 
 
 
