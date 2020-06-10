@@ -153,7 +153,12 @@
 * Actividad en zoom de repaso de algoritmos   
 * Algoritmos heuristicos
 * Algoritmos geneticos   
-* Algorimos voraces
+* Algorimos voraces   
+   
+**Fecha: 09/06/20**   
+* Quiz 6   
+* Algoritmos geneticos      
+
 
 
 
