@@ -157,7 +157,20 @@
    
 **Fecha: 09/06/20**   
 * Quiz 6   
-* Algoritmos geneticos      
+* Algoritmos geneticos       
+   
+**Fecha: 11/06/20**   
+* Algoritmos Voraces   
+* Dijkstra   
+* Cashier problem   
+* Huffman coding   
+* Traveling salesman   
+* A lgoritmos probabilisticos   
+* Hashing   
+* Sorting   
+* Searching   
+* Geek corner: Web aplications   
+
 
 
 
