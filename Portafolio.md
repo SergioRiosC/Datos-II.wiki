@@ -134,7 +134,7 @@
 * A*       
    
 **Fecha: 26/05/20**   
-* Desoño de algoritmos    
+* Deseño de algoritmos    
 * Divide and conquer      
    
 **Fecha:28/05/20**   
@@ -165,11 +165,18 @@
 * Cashier problem   
 * Huffman coding   
 * Traveling salesman   
-* A lgoritmos probabilisticos   
+* Algoritmos probabilisticos   
 * Hashing   
 * Sorting   
 * Searching   
-* Geek corner: Web aplications   
+* Geek corner: Web aplications      
+   
+**Fecha: 16/06/20**   
+* Actividad de repaso Teams   
+* Finalizacion de diseño de algoritmos   
+   
+**Fecha: 18/06/20**   
+* 
 
 
 
