@@ -176,7 +176,8 @@
 * Finalizacion de diseño de algoritmos   
    
 **Fecha: 18/06/20**   
-* 
+* Revision de avance de proyecto   
+
 
 
 
