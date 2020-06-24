@@ -176,7 +176,14 @@
 * Finalizacion de diseño de algoritmos   
    
 **Fecha: 18/06/20**   
-* Revision de avance de proyecto   
+* Revision de avance de proyecto       
+   
+**Fecha: 23/06/20**   
+* Quiz 7   
+* Actividad de inicio de Estructura de almacenamiento externo   
+     
+**Fecha: 25/06/20**   
+* 
 
 
 
@@ -189,6 +196,3 @@
 
 
 
-
-
- 
