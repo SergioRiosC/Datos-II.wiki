@@ -183,6 +183,11 @@
 * Actividad de inicio de Estructura de almacenamiento externo   
      
 **Fecha: 25/06/20**   
+* Presentaciones de grupos de tema Estructura de almacenamiento externo      
+* Estructuras de almacenamiento externo   
+* HDD   
+   
+**Fecha: 30/06/20**   
 * 
 
 
