@@ -188,7 +188,13 @@
 * HDD   
    
 **Fecha: 30/06/20**   
-* 
+* Revision de avance de proyecto         
+* Disk arrays   
+* Actividad de grupos RAID   
+   
+   
+**Fecha: 2/07/20**   
+*
 
 
 
