@@ -190,11 +190,14 @@
 **Fecha: 30/06/20**   
 * Revision de avance de proyecto         
 * Disk arrays   
-* Actividad de grupos RAID   
+* Actividad de grupos RAID      
+* RAID 0, 1, 2, 4, 5, 6, 1+0, 0+1
    
    
 **Fecha: 2/07/20**   
-*
+* Quiz 8   
+* File Systems    
+* Final de Estructuras de almacenamiento externo
 
 
 
