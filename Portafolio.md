@@ -197,7 +197,14 @@
 **Fecha: 2/07/20**   
 * Quiz 8   
 * File Systems    
-* Final de Estructuras de almacenamiento externo
+* Final de Estructuras de almacenamiento externo      
+
+**Del 2/07/20 al 14/07/20 Semana de receso**     
+  
+**Fecha 14/07/20**    
+* Kahoot de repaso   
+* Algoritmos de compresion   
+* Huffman Code   
 
 
 
