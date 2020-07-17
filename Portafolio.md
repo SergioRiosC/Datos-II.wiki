@@ -204,7 +204,10 @@
 **Fecha 14/07/20**    
 * Kahoot de repaso   
 * Algoritmos de compresion   
-* Huffman Code   
+* Huffman Code      
+   
+**Fecha 16/07/20**   
+* LZ77
 
 
 
