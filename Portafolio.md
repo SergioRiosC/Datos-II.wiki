@@ -207,7 +207,15 @@
 * Huffman Code      
    
 **Fecha 16/07/20**   
-* LZ77
+* LZ77   
+   
+**Fecha: 21/07/20**   
+* LZ78   
+* Actividad em grupos LZ78   
+* LZW   
+* Aritmethic encoding   
+    
+
 
 
 
