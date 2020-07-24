@@ -213,7 +213,12 @@
 * LZ78   
 * Actividad em grupos LZ78   
 * LZW   
-* Aritmethic encoding   
+* Aritmethic encoding      
+   
+**Fecha: 23/07/20**   
+* Quiz 9   
+* Bases de datos   
+* 
     
 
 
