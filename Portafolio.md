@@ -217,8 +217,17 @@
    
 **Fecha: 23/07/20**   
 * Quiz 9   
-* Bases de datos   
-* 
+* Bases de datos      
+* CREATE
+   
+**Fecha:28/07/20**   
+* SELECT   
+* INSERT   
+* UPDATE   
+* DELETE   
+* Base de datos funcionando    
+* Actividad 2   
+ 
     
 
 
