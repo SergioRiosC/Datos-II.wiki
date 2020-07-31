@@ -226,7 +226,11 @@
 * UPDATE   
 * DELETE   
 * Base de datos funcionando    
-* Actividad 2   
+* Actividad 2      
+   
+**Fecha: 30/07/20**   
+* Quiz 10   
+
  
     
 
